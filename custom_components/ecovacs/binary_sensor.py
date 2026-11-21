@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from typing import override
 
 from deebot_client.capabilities import CapabilityEvent
-from deebot_client.events import Event
+from deebot_client.events import CleanJobEvent, Event
 from deebot_client.events.water_info import MopAttachedEvent
 from sucks import VacBot
 
@@ -38,6 +38,15 @@ class EcovacsBinarySensorEntityDescription[EventT: Event](
 
 
 ENTITY_DESCRIPTIONS: tuple[EcovacsBinarySensorEntityDescription, ...] = (
+    # Tidy Rooms fork: on from the start to the end of a cleaning job, also
+    # while the robot is at the station mid-job (emptying, mop washing).
+    EcovacsBinarySensorEntityDescription[CleanJobEvent](
+        capability_fn=lambda caps: caps.clean.job,
+        value_fn=lambda e: e.active,
+        key="clean_job",
+        translation_key="clean_job",
+        device_class=BinarySensorDeviceClass.RUNNING,
+    ),
     EcovacsBinarySensorEntityDescription[MopAttachedEvent](
         capability_fn=lambda caps: caps.water.mop_attached if caps.water else None,
         value_fn=lambda e: e.value,
