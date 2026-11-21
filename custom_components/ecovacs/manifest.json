@@ -1,13 +1,25 @@
 {
   "domain": "ecovacs",
   "name": "Ecovacs",
-  "categories": ["appliances_cleaning.cleaning", "garden_plants"],
-  "codeowners": ["@mib1185", "@edenhaus", "@Augar"],
+  "codeowners": [
+    "@salvatore-081"
+  ],
   "config_flow": true,
-  "connectivity": ["cloud"],
-  "documentation": "https://www.home-assistant.io/integrations/ecovacs",
+  "connectivity": [
+    "cloud"
+  ],
+  "documentation": "https://github.com/salvatore-081/ha-ecovacs-t90",
   "integration_type": "hub",
   "iot_class": "cloud_push",
-  "loggers": ["sleekxmppfs", "sucks", "deebot_client"],
-  "requirements": ["py-sucks==0.9.11", "deebot-client==18.7.0"]
+  "issue_tracker": "https://github.com/salvatore-081/ha-ecovacs-t90/issues",
+  "loggers": [
+    "sleekxmppfs",
+    "sucks",
+    "deebot_client"
+  ],
+  "requirements": [
+    "py-sucks==0.9.11",
+    "deebot-client @ https://github.com/salvatore-081/client.py/releases/download/18.7.0.post1/deebot_client-18.7.0.post1-cp314-cp314-musllinux_1_2_x86_64.whl"
+  ],
+  "version": "2026.11.2.1"
 }
