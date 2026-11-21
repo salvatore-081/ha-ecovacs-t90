@@ -1,0 +1,441 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "A conta j\u00e1 est\u00e1 configurada"
+        },
+        "error": {
+            "cannot_connect": "Falha ao conectar",
+            "invalid_auth": "Autentica\u00e7\u00e3o inv\u00e1lida",
+            "invalid_url": "URL inv\u00e1lida",
+            "invalid_url_schema_override_mqtt_url": "Esquema de URL MQTT inv\u00e1lido.\nA URL deve come\u00e7ar com `mqtt://` ou `mqtts://`.",
+            "invalid_url_schema_override_rest_url": "Esquema de URL REST inv\u00e1lido.\nA URL deve come\u00e7ar com `http://` ou `https://`.",
+            "invalid_verification_code": "O c\u00f3digo de verifica\u00e7\u00e3o \u00e9 inv\u00e1lido ou expirou.",
+            "unknown": "Erro inesperado"
+        },
+        "step": {
+            "auth": {
+                "data": {
+                    "country": "Pa\u00eds",
+                    "override_mqtt_url": "URL MQTT",
+                    "override_rest_url": "URL REST",
+                    "password": "Senha",
+                    "username": "Usu\u00e1rio",
+                    "verify_mqtt_certificate": "Verificar certificado SSL MQTT"
+                },
+                "data_description": {
+                    "override_mqtt_url": "Insira a URL MQTT da sua inst\u00e2ncia auto-hospedada, incluindo o esquema (mqtt/mqtts).",
+                    "override_rest_url": "Insira a URL REST da sua inst\u00e2ncia auto-hospedada, incluindo o esquema (http/https)."
+                }
+            },
+            "device_verification": {
+                "data": {
+                    "verification_code": "C\u00f3digo de verifica\u00e7\u00e3o"
+                },
+                "description": "Insira o c\u00f3digo de verifica\u00e7\u00e3o que a Ecovacs enviou para {username} para confirmar o Home Assistant como um dispositivo confi\u00e1vel."
+            },
+            "reauth_confirm": {
+                "data": {
+                    "password": "Senha"
+                },
+                "description": "Insira a senha da Ecovacs de {username} para reconectar a integra\u00e7\u00e3o."
+            },
+            "user": {
+                "data": {
+                    "mode": "Modo"
+                },
+                "data_description": {
+                    "mode": "Selecione o modo que deseja usar para se conectar ao Ecovacs. Se n\u00e3o tiver certeza, selecione **Nuvem**.\n\nSelecione **Auto-hospedado** apenas se voc\u00ea tiver uma inst\u00e2ncia auto-hospedada em funcionamento."
+                }
+            }
+        }
+    },
+    "entity": {
+        "binary_sensor": {
+            "water_mop_attached": {
+                "name": "Esfreg\u00e3o acoplado"
+            }
+        },
+        "button": {
+            "relocate": {
+                "name": "Realocar"
+            },
+            "reset_lifespan_air_freshener": {
+                "name": "Redefinir a vida \u00fatil do purificador de ar"
+            },
+            "reset_lifespan_blade": {
+                "name": "Redefinir vida \u00fatil da l\u00e2mina"
+            },
+            "reset_lifespan_brush": {
+                "name": "Redefinir vida \u00fatil da escova principal"
+            },
+            "reset_lifespan_cleaning_solution": {
+                "name": "Redefinir vida \u00fatil da solu\u00e7\u00e3o de limpeza"
+            },
+            "reset_lifespan_dust_bag": {
+                "name": "Redefinir vida \u00fatil do saco de p\u00f3"
+            },
+            "reset_lifespan_dust_bucket": {
+                "name": "Redefinir vida \u00fatil do balde de p\u00f3"
+            },
+            "reset_lifespan_dust_case_heap": {
+                "name": "Redefinir vida \u00fatil do filtro do coletor de p\u00f3"
+            },
+            "reset_lifespan_dust_container_filter": {
+                "name": "Redefinir vida \u00fatil do filtro do recipiente de p\u00f3"
+            },
+            "reset_lifespan_filter": {
+                "name": "Redefinir vida \u00fatil do filtro"
+            },
+            "reset_lifespan_hand_filter": {
+                "name": "Redefinir vida \u00fatil do filtro de m\u00e3o"
+            },
+            "reset_lifespan_heavy_duty_cleaning_solution": {
+                "name": "Redefinir vida \u00fatil da solu\u00e7\u00e3o de limpeza pesada"
+            },
+            "reset_lifespan_lens_brush": {
+                "name": "Redefinir vida \u00fatil da escova de lente"
+            },
+            "reset_lifespan_mop_washing_tray": {
+                "name": "Redefinir vida \u00fatil da bandeja de lavagem do mop"
+            },
+            "reset_lifespan_round_mop": {
+                "name": "Redefinir vida \u00fatil do esfreg\u00e3o redondo"
+            },
+            "reset_lifespan_sewage_box": {
+                "name": "Redefinir vida \u00fatil do reservat\u00f3rio de \u00e1gua suja"
+            },
+            "reset_lifespan_side_brush": {
+                "name": "Redefinir vida \u00fatil da escova lateral"
+            },
+            "reset_lifespan_station_filter": {
+                "name": "Redefinir a vida \u00fatil do filtro da esta\u00e7\u00e3o"
+            },
+            "reset_lifespan_strainer": {
+                "name": "Redefinir vida \u00fatil do filtro de malha"
+            },
+            "reset_lifespan_trimmer_brush": {
+                "name": "Redefinir vida \u00fatil da escova do aparador de bordas"
+            },
+            "reset_lifespan_unit_care": {
+                "name": "Redefinir vida \u00fatil do cuidado da unidade"
+            },
+            "reset_lifespan_uv_sanitizer": {
+                "name": "Redefinir vida \u00fatil do sanitizador UV"
+            },
+            "reset_lifespan_water_sink": {
+                "name": "Redefinir vida \u00fatil da bandeja de lavagem"
+            },
+            "reset_lifespan_weed_rope": {
+                "name": "Redefinir vida \u00fatil do fio do aparador de bordas"
+            },
+            "station_action_clean_base": {
+                "name": "Limpar base"
+            },
+            "station_action_dry_mop": {
+                "name": "Secar esfreg\u00e3o"
+            },
+            "station_action_empty_dustbin": {
+                "name": "Esvaziar a lixeira"
+            },
+            "station_action_wash_mop": {
+                "name": "Lavar mop"
+            }
+        },
+        "event": {
+            "last_job": {
+                "name": "\u00daltimo trabalho",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "finished": "Conclu\u00eddo",
+                            "finished_with_warnings": "Conclu\u00eddo com avisos",
+                            "manually_stopped": "Parado manualmente"
+                        }
+                    }
+                }
+            }
+        },
+        "image": {
+            "map": {
+                "name": "Mapa"
+            }
+        },
+        "number": {
+            "clean_count": {
+                "name": "Contagem de limpezas"
+            },
+            "cut_direction": {
+                "name": "Dire\u00e7\u00e3o de corte"
+            },
+            "mop_wash_interval": {
+                "name": "Intervalo de lavagem do esfreg\u00e3o"
+            },
+            "volume": {
+                "name": "Volume"
+            },
+            "water_amount": {
+                "name": "N\u00edvel de fluxo de \u00e1gua"
+            }
+        },
+        "select": {
+            "active_map": {
+                "name": "Mapa ativo"
+            },
+            "auto_empty": {
+                "name": "Frequ\u00eancia de esvaziamento autom\u00e1tico",
+                "state": {
+                    "auto": "Auto",
+                    "min_10": "10 minutos",
+                    "min_15": "15 minutos",
+                    "min_25": "25 minutos",
+                    "smart": "Inteligente"
+                }
+            },
+            "efficiency_mode": {
+                "name": "Modo de efici\u00eancia",
+                "state": {
+                    "energy_efficient_mode": "Eficiente em energia",
+                    "standard_mode": "Padr\u00e3o"
+                }
+            },
+            "water_amount": {
+                "name": "N\u00edvel de fluxo de \u00e1gua",
+                "state": {
+                    "high": "Alto",
+                    "low": "Baixo",
+                    "ultrahigh": "Ultra-alto"
+                }
+            },
+            "work_mode": {
+                "name": "Modo de trabalho",
+                "state": {
+                    "mop": "Esfregar",
+                    "mop_after_vacuum": "Passar pano ap\u00f3s aspirar",
+                    "vacuum": "Aspirador",
+                    "vacuum_and_mop": "Aspirar e passar pano"
+                }
+            }
+        },
+        "sensor": {
+            "error": {
+                "name": "Erro",
+                "state_attributes": {
+                    "description": {
+                        "name": "Descri\u00e7\u00e3o"
+                    }
+                }
+            },
+            "lifespan_air_freshener": {
+                "name": "Vida \u00fatil do purificador de ar"
+            },
+            "lifespan_blade": {
+                "name": "Vida \u00fatil da l\u00e2mina"
+            },
+            "lifespan_brush": {
+                "name": "Vida \u00fatil da escova principal"
+            },
+            "lifespan_cleaning_solution": {
+                "name": "Vida \u00fatil da solu\u00e7\u00e3o de limpeza"
+            },
+            "lifespan_dust_bag": {
+                "name": "Vida \u00fatil do saco de p\u00f3"
+            },
+            "lifespan_dust_bucket": {
+                "name": "Vida \u00fatil do balde de p\u00f3"
+            },
+            "lifespan_dust_case_heap": {
+                "name": "Vida \u00fatil do filtro do coletor de p\u00f3"
+            },
+            "lifespan_dust_container_filter": {
+                "name": "Vida \u00fatil do filtro do recipiente de p\u00f3"
+            },
+            "lifespan_filter": {
+                "name": "Vida \u00fatil do filtro"
+            },
+            "lifespan_hand_filter": {
+                "name": "Vida \u00fatil do filtro de m\u00e3o"
+            },
+            "lifespan_heavy_duty_cleaning_solution": {
+                "name": "Vida \u00fatil da solu\u00e7\u00e3o de limpeza pesada"
+            },
+            "lifespan_lens_brush": {
+                "name": "Vida \u00fatil da escova de lentes"
+            },
+            "lifespan_main_brush": {
+                "name": "Vida \u00fatil da escova principal"
+            },
+            "lifespan_mop_washing_tray": {
+                "name": "Vida \u00fatil da bandeja de lavagem do mop"
+            },
+            "lifespan_round_mop": {
+                "name": "Vida \u00fatil do mop redondo"
+            },
+            "lifespan_sewage_box": {
+                "name": "Vida \u00fatil do reservat\u00f3rio de \u00e1gua suja"
+            },
+            "lifespan_side_brush": {
+                "name": "Vida \u00fatil da escova lateral"
+            },
+            "lifespan_station_filter": {
+                "name": "Vida \u00fatil do filtro da esta\u00e7\u00e3o"
+            },
+            "lifespan_strainer": {
+                "name": "Vida \u00fatil do filtro de malha"
+            },
+            "lifespan_trimmer_brush": {
+                "name": "Vida \u00fatil da escova do aparador de bordas"
+            },
+            "lifespan_unit_care": {
+                "name": "Vida \u00fatil do cuidado da unidade"
+            },
+            "lifespan_uv_sanitizer": {
+                "name": "Vida \u00fatil do sanitizador UV"
+            },
+            "lifespan_water_sink": {
+                "name": "Vida \u00fatil da bandeja de lavagem"
+            },
+            "lifespan_weed_rope": {
+                "name": "Vida \u00fatil do fio do aparador de bordas"
+            },
+            "network_ip": {
+                "name": "Endere\u00e7o IP"
+            },
+            "network_rssi": {
+                "name": "RSSI do Wi-Fi"
+            },
+            "network_ssid": {
+                "name": "SSID do Wi-Fi"
+            },
+            "station_state": {
+                "name": "Estado da esta\u00e7\u00e3o",
+                "state": {
+                    "drying_mop": "Secagem do esfreg\u00e3o",
+                    "emptying_dustbin": "Esvaziando a lixeira",
+                    "idle": "Ocioso",
+                    "washing_mop": "Lavando o esfreg\u00e3o"
+                }
+            },
+            "stats_area": {
+                "name": "\u00c1rea limpa"
+            },
+            "stats_area_mower": {
+                "name": "\u00c1rea cortada"
+            },
+            "stats_time": {
+                "name": "Dura\u00e7\u00e3o da limpeza"
+            },
+            "stats_time_mower": {
+                "name": "Dura\u00e7\u00e3o do corte"
+            },
+            "total_stats_area": {
+                "name": "\u00c1rea total limpa"
+            },
+            "total_stats_area_mower": {
+                "name": "\u00c1rea total cortada"
+            },
+            "total_stats_cleanings": {
+                "name": "Total de limpezas"
+            },
+            "total_stats_cleanings_mower": {
+                "name": "Total de cortes"
+            },
+            "total_stats_time": {
+                "name": "Dura\u00e7\u00e3o total da limpeza"
+            },
+            "total_stats_time_mower": {
+                "name": "Dura\u00e7\u00e3o total do corte"
+            }
+        },
+        "switch": {
+            "advanced_mode": {
+                "name": "Modo avan\u00e7ado"
+            },
+            "auto_empty": {
+                "name": "Esvaziamento autom\u00e1tico"
+            },
+            "border_spin": {
+                "name": "Giro de borda"
+            },
+            "border_switch": {
+                "name": "Interruptor de borda"
+            },
+            "carpet_auto_fan_boost": {
+                "name": "Suc\u00e7\u00e3o com refor\u00e7o autom\u00e1tico em tapetes"
+            },
+            "child_lock": {
+                "name": "Trava infantil"
+            },
+            "clean_preference": {
+                "name": "Prefer\u00eancia de limpeza"
+            },
+            "continuous_cleaning": {
+                "name": "Limpeza cont\u00ednua"
+            },
+            "cross_map_border_warning": {
+                "name": "Aviso de cruzamento de fronteira no mapa"
+            },
+            "move_up_warning": {
+                "name": "Aviso de subida"
+            },
+            "safe_protect": {
+                "name": "Prote\u00e7\u00e3o segura"
+            },
+            "true_detect": {
+                "name": "Detec\u00e7\u00e3o verdadeira"
+            }
+        },
+        "vacuum": {
+            "vacuum": {
+                "state_attributes": {
+                    "fan_speed": {
+                        "state": {
+                            "max": "M\u00e1x.",
+                            "max_plus": "M\u00e1x+",
+                            "quiet": "Silencioso"
+                        }
+                    },
+                    "rooms": {
+                        "name": "C\u00f4modos"
+                    }
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "device_verification_required": {
+            "message": "Verifica\u00e7\u00e3o do dispositivo necess\u00e1ria"
+        },
+        "invalid_auth": {
+            "message": "Credenciais inv\u00e1lidas"
+        },
+        "setup_error": {
+            "message": "Erro durante a configura\u00e7\u00e3o"
+        },
+        "vacuum_raw_get_positions_not_supported": {
+            "message": "N\u00e3o h\u00e1 suporte para recuperar as posi\u00e7\u00f5es dos carregadores e do pr\u00f3prio dispositivo"
+        },
+        "vacuum_send_command_not_supported": {
+            "message": "O comando {command} n\u00e3o \u00e9 compat\u00edvel com {name}"
+        },
+        "vacuum_send_command_params_dict": {
+            "message": "Os par\u00e2metros devem ser um dicion\u00e1rio e n\u00e3o uma lista"
+        },
+        "vacuum_send_command_params_required": {
+            "message": "Par\u00e2metros s\u00e3o necess\u00e1rios para o comando: {command}"
+        }
+    },
+    "selector": {
+        "installation_mode": {
+            "options": {
+                "cloud": "Nuvem",
+                "self_hosted": "Auto-hospedado"
+            }
+        }
+    },
+    "services": {
+        "raw_get_positions": {
+            "description": "Recupera uma resposta bruta contendo as posi\u00e7\u00f5es dos carregadores e do pr\u00f3prio dispositivo.",
+            "name": "Obter posi\u00e7\u00f5es brutas"
+        }
+    }
+}
