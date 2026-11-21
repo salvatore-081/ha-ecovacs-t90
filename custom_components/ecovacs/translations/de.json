@@ -51,6 +51,9 @@
     },
     "entity": {
         "binary_sensor": {
+            "clean_job": {
+                "name": "Reinigung l\u00e4uft"
+            },
             "water_mop_attached": {
                 "name": "Mopp angebracht"
             }
