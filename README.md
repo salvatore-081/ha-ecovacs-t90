@@ -1,6 +1,6 @@
 # Ecovacs integration with the T90 PRO OMNI fix
 
-A copy of the Home Assistant **2026.11.2** `ecovacs` integration that uses a patched
+A copy of the Home Assistant **2026.12.0** `ecovacs` integration that uses a patched
 [deebot-client](https://github.com/salvatore-081/client.py/tree/t90-work-state) for the
 DEEBOT T90 PRO OMNI family (classes `twunby`, `k2iwaq` and their aliases).
 
@@ -23,7 +23,7 @@ config entry stay the same.
 
 ## Limits
 
-- **Home Assistant 2026.11.2 only.** A custom integration with the same domain replaces the
+- **Home Assistant 2026.12.0 only.** A custom integration with the same domain replaces the
   built-in one, and this copy does not follow Home Assistant updates. Before updating Home
   Assistant, check this repository for a matching release, or remove the copy.
 - **x86_64 (musl) only**: the requirement is a wheel built for the Home Assistant OS / container
