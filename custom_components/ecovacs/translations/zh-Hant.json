@@ -6,9 +6,9 @@
         "error": {
             "cannot_connect": "\u9023\u7dda\u5931\u6557",
             "invalid_auth": "\u8eab\u4efd\u9a57\u8b49\u7121\u6548",
-            "invalid_url": "URL \u7121\u6548",
-            "invalid_url_schema_override_mqtt_url": "MQTT URL scheme \u7121\u6548\u3002\nURL \u61c9\u8a72\u4ee5 `mqtt://` or `mqtts://` \u958b\u982d\u3002",
-            "invalid_url_schema_override_rest_url": "REST URL scheme \u7121\u6548\u3002\nURL \u61c9\u8a72\u4ee5 `http://` or `https://` \u958b\u982d\u3002",
+            "invalid_url": "\u7db2\u5740\u7121\u6548",
+            "invalid_url_schema_override_mqtt_url": "MQTT \u7db2\u5740 scheme \u7121\u6548\u3002\n\u7db2\u5740\u61c9\u8a72\u4ee5 `mqtt://` or `mqtts://` \u958b\u982d\u3002",
+            "invalid_url_schema_override_rest_url": "REST \u7db2\u5740 scheme \u7121\u6548\u3002\n\u7db2\u5740\u61c9\u8a72\u4ee5 `http://` or `https://` \u958b\u982d\u3002",
             "invalid_verification_code": "\u9a57\u8b49\u78bc\u7121\u6548\u6216\u5df2\u904e\u671f\u3002",
             "unknown": "\u672a\u9810\u671f\u932f\u8aa4"
         },
@@ -16,15 +16,15 @@
             "auth": {
                 "data": {
                     "country": "\u570b\u5bb6",
-                    "override_mqtt_url": "MQTT URL",
-                    "override_rest_url": "REST URL",
+                    "override_mqtt_url": "MQTT \u7db2\u5740",
+                    "override_rest_url": "REST \u7db2\u5740",
                     "password": "\u5bc6\u78bc",
                     "username": "\u4f7f\u7528\u8005\u540d\u7a31",
                     "verify_mqtt_certificate": "\u9a57\u8b49 MQTT SSL \u8a8d\u8b49"
                 },
                 "data_description": {
-                    "override_mqtt_url": "\u8f38\u5165\u81ea\u8a17\u7ba1\u5be6\u4f8b\u7684 MQTT URL\u3001\u5305\u62ec scheme\uff08mqtt/mqtts\uff09\u3002",
-                    "override_rest_url": "\u8f38\u5165\u81ea\u8a17\u7ba1\u5be6\u4f8b\u7684 REST URL\u3001\u5305\u62ec scheme\uff08http/https\uff09\u3002"
+                    "override_mqtt_url": "\u8f38\u5165\u81ea\u8a17\u7ba1\u5be6\u4f8b\u7684 MQTT \u7db2\u5740\u3001\u5305\u62ec scheme\uff08mqtt/mqtts\uff09\u3002",
+                    "override_rest_url": "\u8f38\u5165\u81ea\u8a17\u7ba1\u5be6\u4f8b\u7684 REST \u7db2\u5740\u3001\u5305\u62ec scheme\uff08http/https\uff09\u3002"
                 }
             },
             "device_verification": {

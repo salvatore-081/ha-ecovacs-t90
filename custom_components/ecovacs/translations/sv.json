@@ -7,8 +7,8 @@
             "cannot_connect": "Det gick inte att ansluta",
             "invalid_auth": "Ogiltig autentisering",
             "invalid_url": "Ogiltig URL",
-            "invalid_url_schema_override_mqtt_url": "Ogiltigt MQTT-URL-schema. \nURL:en ska b\u00f6rja med `mqtt://` eller `mqtts://`.",
-            "invalid_url_schema_override_rest_url": "Ogiltigt REST URL-schema.\nURL:en ska b\u00f6rja med `http://` eller `https://`.",
+            "invalid_url_schema_override_mqtt_url": "Ogiltigt MQTT-URL-schema.\nURL:en ska b\u00f6rja med mqtt:// eller mqtts://.",
+            "invalid_url_schema_override_rest_url": "Ogiltigt REST-URL-schema.\nURL:en ska b\u00f6rja med http:// eller https://.",
             "invalid_verification_code": "Verifieringskoden \u00e4r ogiltig eller har g\u00e5tt ut.",
             "unknown": "Ov\u00e4ntat fel"
         },
@@ -20,11 +20,11 @@
                     "override_rest_url": "REST-URL",
                     "password": "L\u00f6senord",
                     "username": "Anv\u00e4ndarnamn",
-                    "verify_mqtt_certificate": "Verifiera MQTT-SSL-certifikat"
+                    "verify_mqtt_certificate": "Verifiera MQTT-certifikatet"
                 },
                 "data_description": {
-                    "override_mqtt_url": "Ange MQTT-URL:en f\u00f6r din lokalt installerade instans, inklusive schemat (mqtt/mqtts).",
-                    "override_rest_url": "Ange REST-URL:en f\u00f6r din lokalt installerade instans, inklusive schemat (http/https)."
+                    "override_mqtt_url": "Ange MQTT-URL:en till din egen driftinstans, inklusive protokoll (mqtt/mqtts).",
+                    "override_rest_url": "Ange REST-URL:en till din egen driftinstans, inklusive protokoll (http/https)."
                 }
             },
             "device_verification": {
@@ -44,7 +44,7 @@
                     "mode": "L\u00e4ge"
                 },
                 "data_description": {
-                    "mode": "V\u00e4lj det l\u00e4ge som du vill anv\u00e4nda f\u00f6r att ansluta till Ecovacs. Om du \u00e4r os\u00e4ker v\u00e4ljer du \"Cloud\".\n\nV\u00e4lj \"Sj\u00e4lvhanterad\" endast om du har en fungerande sj\u00e4lvhanterad instans."
+                    "mode": "V\u00e4lj vilket l\u00e4ge du vill anv\u00e4nda f\u00f6r att ansluta till Ecovacs. Om du \u00e4r os\u00e4ker v\u00e4ljer du **Moln**.\n\nV\u00e4lj **Egen drift** endast om du har en fungerande instans med egen drift."
                 }
             }
         }
@@ -52,15 +52,15 @@
     "entity": {
         "binary_sensor": {
             "water_mop_attached": {
-                "name": "Moppen monterad"
+                "name": "Mopptillsats monterad"
             }
         },
         "button": {
             "relocate": {
-                "name": "Omlokalisera"
+                "name": "Flytta roboten"
             },
             "reset_lifespan_air_freshener": {
-                "name": "\u00c5terst\u00e4ll luftfr\u00e4scharens livsl\u00e4ngd"
+                "name": "\u00c5terst\u00e4ll doftmodulens livsl\u00e4ngd"
             },
             "reset_lifespan_blade": {
                 "name": "\u00c5terst\u00e4ll bladets livsl\u00e4ngd"
@@ -69,19 +69,19 @@
                 "name": "\u00c5terst\u00e4ll huvudborstens livsl\u00e4ngd"
             },
             "reset_lifespan_cleaning_solution": {
-                "name": "\u00c5terst\u00e4ll reng\u00f6ringsl\u00f6sningens livsl\u00e4ngd"
+                "name": "\u00c5terst\u00e4ll reng\u00f6ringsmedlets livsl\u00e4ngd"
             },
             "reset_lifespan_dust_bag": {
                 "name": "\u00c5terst\u00e4ll dammp\u00e5sens livsl\u00e4ngd"
             },
             "reset_lifespan_dust_bucket": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r dammbeh\u00e5llare"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r dammbeh\u00e5llaren"
             },
             "reset_lifespan_dust_case_heap": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r dammbeh\u00e5llarfilter"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r filtret i dammbeh\u00e5llaren"
             },
             "reset_lifespan_dust_container_filter": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r dammbeh\u00e5llarfilter"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r dammbeh\u00e5llarens filter"
             },
             "reset_lifespan_filter": {
                 "name": "\u00c5terst\u00e4ll filtrets livsl\u00e4ngd"
@@ -90,16 +90,16 @@
                 "name": "\u00c5terst\u00e4ll handfiltrets livsl\u00e4ngd"
             },
             "reset_lifespan_heavy_duty_cleaning_solution": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r reng\u00f6ringsl\u00f6sning f\u00f6r grundlig reng\u00f6ring"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r grovreng\u00f6ringsmedlet"
             },
             "reset_lifespan_lens_brush": {
                 "name": "\u00c5terst\u00e4ll linsborstens livsl\u00e4ngd"
             },
             "reset_lifespan_mop_washing_tray": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r moppbrickan"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r mopptv\u00e4ttbrickan"
             },
             "reset_lifespan_round_mop": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r rund mopp"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r den runda moppen"
             },
             "reset_lifespan_sewage_box": {
                 "name": "\u00c5terst\u00e4ll avloppsbeh\u00e5llarens livsl\u00e4ngd"
@@ -111,7 +111,7 @@
                 "name": "\u00c5terst\u00e4ll stationsfiltrets livsl\u00e4ngd"
             },
             "reset_lifespan_strainer": {
-                "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r sil"
+                "name": "\u00c5terst\u00e4ll livsl\u00e4ngden f\u00f6r silen"
             },
             "reset_lifespan_trimmer_brush": {
                 "name": "\u00c5terst\u00e4ll kanttrimmerborstens livsl\u00e4ngd"
@@ -120,19 +120,19 @@
                 "name": "\u00c5terst\u00e4ll livsl\u00e4ngd f\u00f6r enhetsv\u00e5rd"
             },
             "reset_lifespan_uv_sanitizer": {
-                "name": "\u00c5terst\u00e4ll UV-desinfektionsmedlets livsl\u00e4ngd"
+                "name": "\u00c5terst\u00e4ll UV-desinfektionsenhetens livsl\u00e4ngd"
             },
             "reset_lifespan_water_sink": {
-                "name": "\u00c5terst\u00e4ll vattenvaskens livsl\u00e4ngd"
+                "name": "\u00c5terst\u00e4ll vattenbeh\u00e5llarens livsl\u00e4ngd"
             },
             "reset_lifespan_weed_rope": {
                 "name": "\u00c5terst\u00e4ll kanttrimmerlinans livsl\u00e4ngd"
             },
             "station_action_clean_base": {
-                "name": "Reng\u00f6r bas"
+                "name": "Reng\u00f6r basstationen"
             },
             "station_action_dry_mop": {
-                "name": "Torrmopp"
+                "name": "Torka moppen"
             },
             "station_action_empty_dustbin": {
                 "name": "T\u00f6m dammbeh\u00e5llare"
@@ -148,8 +148,8 @@
                     "event_type": {
                         "state": {
                             "finished": "F\u00e4rdig",
-                            "finished_with_warnings": "F\u00e4rdig med varningar",
-                            "manually_stopped": "Manuellt stoppad"
+                            "finished_with_warnings": "Slutf\u00f6rdes med varningar",
+                            "manually_stopped": "Stoppades manuellt"
                         }
                     }
                 }
@@ -165,7 +165,7 @@
                 "name": "Antal reng\u00f6ringar"
             },
             "cut_direction": {
-                "name": "Klippriktning"
+                "name": "Klippningsriktning"
             },
             "mop_wash_interval": {
                 "name": "Intervall f\u00f6r mopptv\u00e4tt"
@@ -174,7 +174,7 @@
                 "name": "Volym"
             },
             "water_amount": {
-                "name": "Vattenfl\u00f6des niv\u00e5"
+                "name": "Vattenfl\u00f6desniv\u00e5"
             }
         },
         "select": {
@@ -182,7 +182,7 @@
                 "name": "Aktiv karta"
             },
             "auto_empty": {
-                "name": "Automatisk t\u00f6mningsfrekvens",
+                "name": "Intervall f\u00f6r automatisk t\u00f6mning",
                 "state": {
                     "auto": "Auto",
                     "min_10": "10 minuter",
@@ -199,7 +199,7 @@
                 }
             },
             "water_amount": {
-                "name": "Vattenfl\u00f6des niv\u00e5",
+                "name": "Vattenfl\u00f6desniv\u00e5",
                 "state": {
                     "high": "H\u00f6g",
                     "low": "L\u00e5g",
@@ -210,10 +210,10 @@
             "work_mode": {
                 "name": "Arbetsl\u00e4ge",
                 "state": {
-                    "mop": "Moppa",
-                    "mop_after_vacuum": "Moppa efter dammsugning",
-                    "vacuum": "Dammsug",
-                    "vacuum_and_mop": "Dammsug och moppa"
+                    "mop": "Moppning",
+                    "mop_after_vacuum": "Moppning efter dammsugning",
+                    "vacuum": "Dammsugning",
+                    "vacuum_and_mop": "Dammsugning och moppning"
                 }
             }
         },
@@ -227,7 +227,7 @@
                 }
             },
             "lifespan_air_freshener": {
-                "name": "Luftfr\u00e4scharens livsl\u00e4ngd"
+                "name": "Doftmodulens livsl\u00e4ngd"
             },
             "lifespan_blade": {
                 "name": "Bladets livsl\u00e4ngd"
@@ -236,19 +236,19 @@
                 "name": "Huvudborstens livsl\u00e4ngd"
             },
             "lifespan_cleaning_solution": {
-                "name": "Reng\u00f6ringsl\u00f6sningens livsl\u00e4ngd"
+                "name": "Reng\u00f6ringsmedlets livsl\u00e4ngd"
             },
             "lifespan_dust_bag": {
                 "name": "Dammp\u00e5sens livsl\u00e4ngd"
             },
             "lifespan_dust_bucket": {
-                "name": "Livsl\u00e4ngd f\u00f6r dammbeh\u00e5llare"
+                "name": "\u00c5terst\u00e5ende livsl\u00e4ngd f\u00f6r dammbeh\u00e5llaren"
             },
             "lifespan_dust_case_heap": {
-                "name": "Livsl\u00e4ngd f\u00f6r dammbeh\u00e5llarfilter"
+                "name": "\u00c5terst\u00e5ende livsl\u00e4ngd f\u00f6r filtret i dammbeh\u00e5llaren"
             },
             "lifespan_dust_container_filter": {
-                "name": "Livsl\u00e4ngd f\u00f6r dammbeh\u00e5llarfilter"
+                "name": "\u00c5terst\u00e5ende livsl\u00e4ngd f\u00f6r dammbeh\u00e5llarens filter"
             },
             "lifespan_filter": {
                 "name": "Filtrets livsl\u00e4ngd"
@@ -257,7 +257,7 @@
                 "name": "Handfiltrets livsl\u00e4ngd"
             },
             "lifespan_heavy_duty_cleaning_solution": {
-                "name": "Livsl\u00e4ngd f\u00f6r reng\u00f6ringsl\u00f6sning f\u00f6r grundlig reng\u00f6ring"
+                "name": "\u00c5terst\u00e5ende livsl\u00e4ngd f\u00f6r grovreng\u00f6ringsmedlet"
             },
             "lifespan_lens_brush": {
                 "name": "Linsborstens livsl\u00e4ngd"
@@ -266,10 +266,10 @@
                 "name": "Huvudborstens livsl\u00e4ngd"
             },
             "lifespan_mop_washing_tray": {
-                "name": "Livsl\u00e4ngd f\u00f6r moppbricka"
+                "name": "\u00c5terst\u00e5ende livsl\u00e4ngd f\u00f6r mopptv\u00e4ttbrickan"
             },
             "lifespan_round_mop": {
-                "name": "Livsl\u00e4ngd f\u00f6r rund mopp"
+                "name": "Livsl\u00e4ngd f\u00f6r den runda moppen"
             },
             "lifespan_sewage_box": {
                 "name": "Avloppsbeh\u00e5llarens livsl\u00e4ngd"
@@ -281,7 +281,7 @@
                 "name": "Livsl\u00e4ngd f\u00f6r stationsfilter"
             },
             "lifespan_strainer": {
-                "name": "Livsl\u00e4ngd f\u00f6r sil"
+                "name": "\u00c5terst\u00e5ende livsl\u00e4ngd f\u00f6r silen"
             },
             "lifespan_trimmer_brush": {
                 "name": "Kanttrimmerborstens livsl\u00e4ngd"
@@ -290,10 +290,10 @@
                 "name": "Livsl\u00e4ngd f\u00f6r enhetsv\u00e5rd"
             },
             "lifespan_uv_sanitizer": {
-                "name": "UV-desinfektionsmedlets livsl\u00e4ngd"
+                "name": "UV-desinfektionsenhetens livsl\u00e4ngd"
             },
             "lifespan_water_sink": {
-                "name": "Livsl\u00e4ngd f\u00f6r vattenvask"
+                "name": "Vattenbeh\u00e5llarens livsl\u00e4ngd"
             },
             "lifespan_weed_rope": {
                 "name": "Kanttrimmerlinans livsl\u00e4ngd"
@@ -310,10 +310,10 @@
             "station_state": {
                 "name": "Stationens tillst\u00e5nd",
                 "state": {
-                    "drying_mop": "Tork mopp",
+                    "drying_mop": "Moppen torkas",
                     "emptying_dustbin": "T\u00f6mmer dammbeh\u00e5llare",
                     "idle": "Inaktiv",
-                    "washing_mop": "Tv\u00e4tt mopp"
+                    "washing_mop": "Moppen tv\u00e4ttas"
                 }
             },
             "stats_area": {
@@ -367,22 +367,22 @@
                 "name": "Barnl\u00e5s"
             },
             "clean_preference": {
-                "name": "Reng\u00f6ringspreferens"
+                "name": "Reng\u00f6ringsinst\u00e4llning"
             },
             "continuous_cleaning": {
                 "name": "Kontinuerlig reng\u00f6ring"
             },
             "cross_map_border_warning": {
-                "name": "Varning f\u00f6r korsande kartkant"
+                "name": "Varning vid passage \u00f6ver kartgr\u00e4ns"
             },
             "move_up_warning": {
-                "name": "Varning f\u00f6r att flytta upp"
+                "name": "Lyftvarning"
             },
             "safe_protect": {
-                "name": "S\u00e4kert skydd"
+                "name": "Skyddsfunktionen Safe Protect"
             },
             "true_detect": {
-                "name": "Sann detektering"
+                "name": "TrueDetect"
             }
         },
         "vacuum": {
@@ -417,20 +417,20 @@
             "message": "Att h\u00e4mta positionerna f\u00f6r laddarna och sj\u00e4lva enheten st\u00f6ds inte"
         },
         "vacuum_send_command_not_supported": {
-            "message": "Kommandot `{command}` st\u00f6ds inte av {name}"
+            "message": "Kommandot {command} st\u00f6ds inte av {name}."
         },
         "vacuum_send_command_params_dict": {
-            "message": "Params m\u00e5ste vara en dictionary ist\u00e4llet f\u00f6r lista"
+            "message": "Parametrarna m\u00e5ste anges som en ordlista, inte som en lista."
         },
         "vacuum_send_command_params_required": {
-            "message": "Params kr\u00e4vs f\u00f6r kommandot: {command}"
+            "message": "Parametrar kr\u00e4vs f\u00f6r kommandot: {command}"
         }
     },
     "selector": {
         "installation_mode": {
             "options": {
                 "cloud": "Moln",
-                "self_hosted": "Lokal installation"
+                "self_hosted": "Egen drift"
             }
         }
     },

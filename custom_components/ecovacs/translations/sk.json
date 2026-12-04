@@ -6,9 +6,9 @@
         "error": {
             "cannot_connect": "Nepodarilo sa pripoji\u0165",
             "invalid_auth": "Neplatn\u00e9 overenie",
-            "invalid_url": "Neplatn\u00e1 adresa URL",
-            "invalid_url_schema_override_mqtt_url": "Neplatn\u00e1 sch\u00e9ma MQTT URL.\nAdresa URL by mala za\u010d\u00edna\u0165 na `mqtt://` alebo `mqtts://`.",
-            "invalid_url_schema_override_rest_url": "Neplatn\u00e1 sch\u00e9ma adresy URL REST.\nAdresa URL by mala za\u010d\u00edna\u0165 na `http://` alebo `https://`.",
+            "invalid_url": "Neplatn\u00e1 URL",
+            "invalid_url_schema_override_mqtt_url": "Neplatn\u00e1 sch\u00e9ma MQTT URL.\nURL by mala za\u010d\u00edna\u0165 na `mqtt://` alebo `mqtts://`.",
+            "invalid_url_schema_override_rest_url": "Neplatn\u00e1 sch\u00e9ma URL REST.\nURL by mala za\u010d\u00edna\u0165 na `http://` alebo `https://`.",
             "invalid_verification_code": "Overovac\u00ed k\u00f3d je neplatn\u00fd alebo jeho platnos\u0165 vypr\u0161ala.",
             "unknown": "Neo\u010dak\u00e1van\u00e1 chyba"
         },
@@ -23,8 +23,8 @@
                     "verify_mqtt_certificate": "Overenie certifik\u00e1tu MQTT SSL"
                 },
                 "data_description": {
-                    "override_mqtt_url": "Zadajte adresu URL MQTT va\u0161ej samostatne hostovanej in\u0161tancie vr\u00e1tane sch\u00e9my (mqtt/mqtts).",
-                    "override_rest_url": "Zadajte adresu URL REST va\u0161ej samostatne hostovanej in\u0161tancie vr\u00e1tane sch\u00e9my (http/https)."
+                    "override_mqtt_url": "Zadajte URL MQTT va\u0161ej samostatne hostovanej in\u0161tancie vr\u00e1tane sch\u00e9my (mqtt/mqtts).",
+                    "override_rest_url": "Zadajte URL REST va\u0161ej samostatne hostovanej in\u0161tancie vr\u00e1tane sch\u00e9my (http/https)."
                 }
             },
             "device_verification": {

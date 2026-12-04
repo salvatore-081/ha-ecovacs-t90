@@ -51,9 +51,6 @@
     },
     "entity": {
         "binary_sensor": {
-            "clean_job": {
-                "name": "Reinigung l\u00e4uft"
-            },
             "water_mop_attached": {
                 "name": "Mopp angebracht"
             }
@@ -99,7 +96,7 @@
                 "name": "Lebensdauer der Objektivb\u00fcrste zur\u00fccksetzen"
             },
             "reset_lifespan_mop_washing_tray": {
-                "name": "Lebensdauer der Mopp-Reinigungswanne zur\u00fccksetzen"
+                "name": "Lebensdauer des Mopp-Wascheinsatzes zur\u00fccksetzen"
             },
             "reset_lifespan_round_mop": {
                 "name": "Lebensdauer des Rundwischers zur\u00fccksetzen"
@@ -269,7 +266,7 @@
                 "name": "Lebensdauer der Hauptb\u00fcrste"
             },
             "lifespan_mop_washing_tray": {
-                "name": "Lebensdauer der Mopp-Reinigungswanne"
+                "name": "Lebensdauer des Mopp-Wascheinsatzes"
             },
             "lifespan_round_mop": {
                 "name": "Lebensdauer des Rundwischers"

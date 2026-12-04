@@ -201,8 +201,8 @@
             "water_amount": {
                 "name": "\u00darove\u0148 pr\u016ftoku vody",
                 "state": {
-                    "high": "Vysok\u00fd",
-                    "low": "N\u00edzk\u00fd",
+                    "high": "Vysok\u00e9",
+                    "low": "N\u00edzk\u00e9",
                     "medium": "St\u0159edn\u00ed",
                     "ultrahigh": "Ultravysok\u00e9"
                 }
@@ -312,7 +312,7 @@
                 "state": {
                     "drying_mop": "Su\u0161\u00edc\u00ed mop",
                     "emptying_dustbin": "Vyprazd\u0148ov\u00e1n\u00ed z\u00e1sobn\u00edku na prach",
-                    "idle": "Ne\u010dinn\u00fd",
+                    "idle": "Ne\u010dinn\u00e9",
                     "washing_mop": "Myc\u00ed mop"
                 }
             },

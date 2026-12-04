@@ -13,6 +13,7 @@
         "step": {
             "auth": {
                 "data": {
+                    "country": "Nazione",
                     "override_rest_url": "URL REST",
                     "password": "Password",
                     "username": "Nome utente",
@@ -43,9 +44,6 @@
     },
     "entity": {
         "binary_sensor": {
-            "clean_job": {
-                "name": "Pulizia in corso"
-            },
             "water_mop_attached": {
                 "name": "Mocio montato"
             }
