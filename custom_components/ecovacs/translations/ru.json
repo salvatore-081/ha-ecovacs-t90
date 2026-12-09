@@ -110,6 +110,11 @@
             }
         },
         "select": {
+            "auto_empty": {
+                "state": {
+                    "auto": "\u0410\u0432\u0442\u043e"
+                }
+            },
             "water_amount": {
                 "name": "\u0423\u0440\u043e\u0432\u0435\u043d\u044c \u043f\u043e\u0442\u043e\u043a\u0430 \u0432\u043e\u0434\u044b",
                 "state": {
