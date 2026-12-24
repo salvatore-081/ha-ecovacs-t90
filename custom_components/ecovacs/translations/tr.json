@@ -74,14 +74,29 @@
             "reset_lifespan_dust_bag": {
                 "name": "Toz torbas\u0131n\u0131n kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rlay\u0131n"
             },
+            "reset_lifespan_dust_bucket": {
+                "name": "Toz haznesinin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
+            },
+            "reset_lifespan_dust_case_heap": {
+                "name": "Toz haznesi filtresinin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
+            },
+            "reset_lifespan_dust_container_filter": {
+                "name": "Toz haznesi filtresinin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
+            },
             "reset_lifespan_filter": {
                 "name": "Filtre \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
             },
             "reset_lifespan_hand_filter": {
                 "name": "El filtresinin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
             },
+            "reset_lifespan_heavy_duty_cleaning_solution": {
+                "name": "A\u011f\u0131r hizmet tipi temizlik sol\u00fcsyonunun kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
+            },
             "reset_lifespan_lens_brush": {
                 "name": "Lens f\u0131r\u00e7as\u0131 \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
+            },
+            "reset_lifespan_mop_washing_tray": {
+                "name": "Paspas y\u0131kama tepsisinin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
             },
             "reset_lifespan_round_mop": {
                 "name": "Yuvarlak paspas \u00f6mr\u00fcn\u00fc s\u0131f\u0131rlay\u0131n"
@@ -94,6 +109,9 @@
             },
             "reset_lifespan_station_filter": {
                 "name": "\u0130stasyon filtresinin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
+            },
+            "reset_lifespan_strainer": {
+                "name": "S\u00fczgecin kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rla"
             },
             "reset_lifespan_trimmer_brush": {
                 "name": "Kenar d\u00fczeltme f\u0131r\u00e7as\u0131n\u0131n kullan\u0131m \u00f6mr\u00fcn\u00fc s\u0131f\u0131rlay\u0131n"
@@ -118,6 +136,9 @@
             },
             "station_action_empty_dustbin": {
                 "name": "Bo\u015f \u00e7\u00f6p kutusu"
+            },
+            "station_action_wash_mop": {
+                "name": "Paspas y\u0131kama"
             }
         },
         "event": {
@@ -146,6 +167,9 @@
             "cut_direction": {
                 "name": "Kesim y\u00f6n\u00fc"
             },
+            "mop_wash_interval": {
+                "name": "Paspas y\u0131kama aral\u0131\u011f\u0131"
+            },
             "volume": {
                 "name": "Ses"
             },
@@ -165,6 +189,13 @@
                     "min_15": "15 dakika",
                     "min_25": "25 dakika",
                     "smart": "Ak\u0131ll\u0131"
+                }
+            },
+            "efficiency_mode": {
+                "name": "Verimlilik modu",
+                "state": {
+                    "energy_efficient_mode": "Enerji verimli",
+                    "standard_mode": "Standart"
                 }
             },
             "water_amount": {
@@ -210,17 +241,32 @@
             "lifespan_dust_bag": {
                 "name": "Toz torbas\u0131n\u0131n kullan\u0131m \u00f6mr\u00fc"
             },
+            "lifespan_dust_bucket": {
+                "name": "Toz haznesinin kullan\u0131m \u00f6mr\u00fc"
+            },
+            "lifespan_dust_case_heap": {
+                "name": "\u00c7\u00f6p kutusu filtresinin kullan\u0131m \u00f6mr\u00fc"
+            },
+            "lifespan_dust_container_filter": {
+                "name": "Toz haznesi filtresinin kullan\u0131m \u00f6mr\u00fc"
+            },
             "lifespan_filter": {
                 "name": "Filtre \u00f6mr\u00fc"
             },
             "lifespan_hand_filter": {
                 "name": "El filtresinin kullan\u0131m \u00f6mr\u00fc"
             },
+            "lifespan_heavy_duty_cleaning_solution": {
+                "name": "A\u011f\u0131r hizmet tipi temizlik sol\u00fcsyonunun kullan\u0131m \u00f6mr\u00fc"
+            },
             "lifespan_lens_brush": {
                 "name": "Lens f\u0131r\u00e7as\u0131n\u0131n \u00f6mr\u00fc"
             },
             "lifespan_main_brush": {
                 "name": "Ana f\u0131r\u00e7a \u00f6mr\u00fc"
+            },
+            "lifespan_mop_washing_tray": {
+                "name": "Paspas y\u0131kama tepsisinin kullan\u0131m \u00f6mr\u00fc"
             },
             "lifespan_round_mop": {
                 "name": "Yuvarlak paspas \u00f6mr\u00fc"
@@ -230,6 +276,12 @@
             },
             "lifespan_side_brush": {
                 "name": "Yan f\u0131r\u00e7a \u00f6mr\u00fc"
+            },
+            "lifespan_station_filter": {
+                "name": "\u0130stasyon filtresinin \u00f6mr\u00fc"
+            },
+            "lifespan_strainer": {
+                "name": "S\u00fczgecin kullan\u0131m \u00f6mr\u00fc"
             },
             "lifespan_trimmer_brush": {
                 "name": "Kenar d\u00fczeltme f\u0131r\u00e7as\u0131n\u0131n kullan\u0131m \u00f6mr\u00fc"
@@ -299,6 +351,9 @@
             "advanced_mode": {
                 "name": "Geli\u015fmi\u015f mod"
             },
+            "auto_empty": {
+                "name": "Otomatik bo\u015faltma"
+            },
             "border_spin": {
                 "name": "S\u0131n\u0131r d\u00f6n\u00fc\u015f\u00fc"
             },
@@ -349,6 +404,15 @@
         }
     },
     "exceptions": {
+        "device_verification_required": {
+            "message": "Cihaz do\u011frulamas\u0131 gerekiyor"
+        },
+        "invalid_auth": {
+            "message": "Ge\u00e7ersiz kimlik bilgileri"
+        },
+        "setup_error": {
+            "message": "Kurulum s\u0131ras\u0131nda hata olu\u015ftu"
+        },
         "vacuum_raw_get_positions_not_supported": {
             "message": "\u015earj cihazlar\u0131n\u0131n ve cihaz\u0131n kendisinin konumlar\u0131n\u0131n al\u0131nmas\u0131 desteklenmiyor"
         },
