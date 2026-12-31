@@ -51,9 +51,6 @@
     },
     "entity": {
         "binary_sensor": {
-            "clean_job": {
-                "name": "Nettoyage en cours"
-            },
             "water_mop_attached": {
                 "name": "Serpilli\u00e8re fix\u00e9e"
             }

@@ -185,9 +185,9 @@
             },
             "water_amount": {
                 "state": {
-                    "high": "Alt/a",
-                    "low": "Baix/a",
-                    "medium": "Mitj\u00e0/na",
+                    "high": "Alt",
+                    "low": "Baix",
+                    "medium": "Mitj\u00e0",
                     "ultrahigh": "Molt alt/a"
                 }
             },

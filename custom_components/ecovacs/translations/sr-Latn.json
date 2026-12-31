@@ -5,11 +5,11 @@
         },
         "error": {
             "cannot_connect": "Povezivanje nije uspelo",
-            "invalid_auth": "Neva\u017ee\u0107i podaci za prijavu",
+            "invalid_auth": "Neva\u017ee\u0107a autentifikacija",
             "invalid_url": "Neispravna URL adresa",
             "invalid_url_schema_override_mqtt_url": "Neispravna MQTT \u0161ema URL-a.\nURL treba da po\u010dinje sa `mqtt://` ili `mqtts://`.",
             "invalid_url_schema_override_rest_url": "Neispravna REST \u0161ema URL-a.\nURL treba da po\u010dinje sa `http://` ili `https://`.",
-            "invalid_verification_code": "Verifikacioni kod je neva\u017ee\u0107i ili je istekao.",
+            "invalid_verification_code": "Verifikacioni kod je neispravan ili je istekao.",
             "unknown": "Neo\u010dekivana gre\u0161ka"
         },
         "step": {
@@ -20,11 +20,11 @@
                     "override_rest_url": "REST URL",
                     "password": "Lozinka",
                     "username": "Korisni\u010dko ime",
-                    "verify_mqtt_certificate": "Proveri MQTT SSL potvrdu"
+                    "verify_mqtt_certificate": "Proveri MQTT SSL sertifikat"
                 },
                 "data_description": {
-                    "override_mqtt_url": "Unesite MQTT URL va\u0161e samostalno hostovane instance, uklju\u010duju\u0107i \u0161emu (mqtt/mqtts).",
-                    "override_rest_url": "Unesite REST URL va\u0161e samostalno hostovane instance, uklju\u010duju\u0107i \u0161emu (http/https)."
+                    "override_mqtt_url": "Unesite MQTT URL samostalno hostovane instance, uklju\u010duju\u0107i \u0161emu (mqtt/mqtts).",
+                    "override_rest_url": "Unesite REST URL samostalno hostovane instance, uklju\u010duju\u0107i \u0161emu (http/https)."
                 }
             },
             "device_verification": {
@@ -44,7 +44,7 @@
                     "mode": "Re\u017eim"
                 },
                 "data_description": {
-                    "mode": "Izaberite re\u017eim koji \u017eelite da koristite za povezivanje sa Ecovacs. Ako niste sigurni, izaberite Cloud.  \n\nIzaberite Samostalno hostovano samo ako imate funkcionalnu samostalno hostovanu instancu."
+                    "mode": "Izaberite re\u017eim koji \u017eelite da koristite za povezivanje sa Ecovacs. Ako niste sigurni, izaberite **Oblak**.\n\nIzaberite **Samostalno hostovano** samo ako imate funkcionalnu samostalno hostovanu instancu."
                 }
             }
         }
@@ -57,10 +57,10 @@
         },
         "button": {
             "relocate": {
-                "name": "Ponovno pozicioniranje"
+                "name": "Ponovo lociraj"
             },
             "reset_lifespan_air_freshener": {
-                "name": "Resetuj trajanje osve\u017eiva\u010da vazduha"
+                "name": "Resetuj vek trajanja osve\u017eiva\u010da vazduha"
             },
             "reset_lifespan_blade": {
                 "name": "Resetuj vek trajanja no\u017eeva"
@@ -69,76 +69,76 @@
                 "name": "Resetuj vek trajanja glavne \u010detke"
             },
             "reset_lifespan_cleaning_solution": {
-                "name": "Resetuj \u017eivotni vek sredstva za \u010di\u0161\u0107enje"
+                "name": "Resetuj vek trajanja sredstva za \u010di\u0161\u0107enje"
             },
             "reset_lifespan_dust_bag": {
-                "name": "Resetuj trajanje vre\u0107e za pra\u0161inu"
+                "name": "Resetuj vek trajanja vre\u0107e za pra\u0161inu"
             },
             "reset_lifespan_dust_bucket": {
-                "name": "Resetuj radni vek posude za pra\u0161inu"
+                "name": "Resetuj vek trajanja posude za pra\u0161inu"
             },
             "reset_lifespan_dust_case_heap": {
-                "name": "Resetuj radni vek filtera kutije za pra\u0161inu"
+                "name": "Resetuj vek trajanja filtera kutije za pra\u0161inu"
             },
             "reset_lifespan_dust_container_filter": {
-                "name": "Resetuj radni vek filtera posude za pra\u0161inu"
+                "name": "Resetuj vek trajanja filtera posude za pra\u0161inu"
             },
             "reset_lifespan_filter": {
                 "name": "Resetuj vek trajanja filtera"
             },
             "reset_lifespan_hand_filter": {
-                "name": "Resetuj trajanje ru\u010dnog filtera"
+                "name": "Resetuj vek trajanja ru\u010dnog filtera"
             },
             "reset_lifespan_heavy_duty_cleaning_solution": {
-                "name": "Resetuj radni vek jakog sredstva za \u010di\u0161\u0107enje"
+                "name": "Resetuj vek trajanja jakog sredstva za \u010di\u0161\u0107enje"
             },
             "reset_lifespan_lens_brush": {
                 "name": "Resetuj vek trajanja \u010detkice za so\u010divo"
             },
             "reset_lifespan_mop_washing_tray": {
-                "name": "Resetuj radni vek posude za pranje krpe"
+                "name": "Resetuj vek trajanja posude za pranje mopa"
             },
             "reset_lifespan_round_mop": {
                 "name": "Resetuj vek trajanja okruglog mopa"
             },
             "reset_lifespan_sewage_box": {
-                "name": "Resetuj \u017eivotni vek posude za prljavu vodu"
+                "name": "Resetuj vek trajanja posude za prljavu vodu"
             },
             "reset_lifespan_side_brush": {
                 "name": "Resetuj vek trajanja bo\u010dne \u010detke"
             },
             "reset_lifespan_station_filter": {
-                "name": "Resetujte \u017eivotni vek filtera stanice"
+                "name": "Resetuj vek trajanja filtera stanice"
             },
             "reset_lifespan_strainer": {
-                "name": "Resetuj radni vek mre\u017eice"
+                "name": "Resetuj vek trajanja mre\u017eice"
             },
             "reset_lifespan_trimmer_brush": {
-                "name": "Resetuj \u017eivotni vek \u010detke trimera"
+                "name": "Resetuj vek trajanja \u010detke trimera za ivice"
             },
             "reset_lifespan_unit_care": {
-                "name": "Resetuj vek odr\u017eavanja ure\u0111aja"
+                "name": "Resetuj vek trajanja odr\u017eavanja ure\u0111aja"
             },
             "reset_lifespan_uv_sanitizer": {
-                "name": "Resetujte vek trajanja UV sredstva za dezinfekciju"
+                "name": "Resetuj vek trajanja UV sterilizatora"
             },
             "reset_lifespan_water_sink": {
-                "name": "Resetuj \u017eivotni vek rezervoara za \u010distu vodu"
+                "name": "Resetuj vek trajanja rezervoara za \u010distu vodu"
             },
             "reset_lifespan_weed_rope": {
-                "name": "Resetuj \u017eivotni vek strune trimera"
+                "name": "Resetuj vek trajanja strune trimera za ivice"
             },
             "station_action_clean_base": {
-                "name": "O\u010distite bazu"
+                "name": "O\u010disti bazu"
             },
             "station_action_dry_mop": {
-                "name": "Suva krpa za brisanje"
+                "name": "Osu\u0161i mop"
             },
             "station_action_empty_dustbin": {
-                "name": "Pra\u017enjenje posude"
+                "name": "Isprazni posudu za pra\u0161inu"
             },
             "station_action_wash_mop": {
-                "name": "Pranje mopa"
+                "name": "Operi mop"
             }
         },
         "event": {
@@ -201,14 +201,14 @@
             "water_amount": {
                 "name": "Nivo protoka vode",
                 "state": {
-                    "high": "Visok",
-                    "low": "Nizak",
-                    "medium": "Srednji",
+                    "high": "Visoko",
+                    "low": "Nisko",
+                    "medium": "Srednje",
                     "ultrahigh": "Ultra visoko"
                 }
             },
             "work_mode": {
-                "name": "Radni re\u017eim",
+                "name": "Re\u017eim rada",
                 "state": {
                     "mop": "Brisanje",
                     "mop_after_vacuum": "Brisanje nakon usisavanja",
@@ -227,7 +227,7 @@
                 }
             },
             "lifespan_air_freshener": {
-                "name": "\u017divotni vek osve\u017eiva\u010da vazduha"
+                "name": "Vek trajanja osve\u017eiva\u010da vazduha"
             },
             "lifespan_blade": {
                 "name": "Vek trajanja no\u017eeva"
@@ -236,19 +236,19 @@
                 "name": "Vek trajanja glavne \u010detke"
             },
             "lifespan_cleaning_solution": {
-                "name": "\u017divotni vek sredstva za \u010di\u0161\u0107enje"
+                "name": "Vek trajanja sredstva za \u010di\u0161\u0107enje"
             },
             "lifespan_dust_bag": {
-                "name": "Vek trajanja vrec\u0301ice za pra\u0161inu"
+                "name": "Vek trajanja vre\u0107e za pra\u0161inu"
             },
             "lifespan_dust_bucket": {
-                "name": "Radni vek posude za pra\u0161inu u bazi"
+                "name": "Vek trajanja posude za pra\u0161inu"
             },
             "lifespan_dust_case_heap": {
-                "name": "Radni vek filtera kutije za pra\u0161inu"
+                "name": "Vek trajanja filtera kutije za pra\u0161inu"
             },
             "lifespan_dust_container_filter": {
-                "name": "Radni vek filtera posude za pra\u0161inu"
+                "name": "Vek trajanja filtera posude za pra\u0161inu"
             },
             "lifespan_filter": {
                 "name": "Vek trajanja filtera"
@@ -257,7 +257,7 @@
                 "name": "Vek trajanja ru\u010dnog filtera"
             },
             "lifespan_heavy_duty_cleaning_solution": {
-                "name": "Radni vek filtera posude za pra\u0161inu"
+                "name": "Vek trajanja jakog sredstva za \u010di\u0161\u0107enje"
             },
             "lifespan_lens_brush": {
                 "name": "Vek trajanja \u010detkice za so\u010divo"
@@ -266,37 +266,37 @@
                 "name": "Vek trajanja glavne \u010detke"
             },
             "lifespan_mop_washing_tray": {
-                "name": "Radni vek posude za pranje krpe"
+                "name": "Vek trajanja posude za pranje mopa"
             },
             "lifespan_round_mop": {
                 "name": "Vek trajanja okruglog mopa"
             },
             "lifespan_sewage_box": {
-                "name": "\u017divotni vek posude za prljavu vodu"
+                "name": "Vek trajanja posude za prljavu vodu"
             },
             "lifespan_side_brush": {
                 "name": "Vek trajanja bo\u010dne \u010detke"
             },
             "lifespan_station_filter": {
-                "name": "Radni vek filtera stanice"
+                "name": "Vek trajanja filtera stanice"
             },
             "lifespan_strainer": {
-                "name": "Radni vek mre\u017eice"
+                "name": "Vek trajanja mre\u017eice"
             },
             "lifespan_trimmer_brush": {
-                "name": "\u017divotni vek \u010detke trimera za ivice"
+                "name": "Vek trajanja \u010detke trimera za ivice"
             },
             "lifespan_unit_care": {
-                "name": "Vek trajanja za odr\u017eavanje ure\u0111aja"
+                "name": "Vek trajanja odr\u017eavanja ure\u0111aja"
             },
             "lifespan_uv_sanitizer": {
-                "name": "Vek trajanja UV dezinfekcionog sredstva"
+                "name": "Vek trajanja UV sterilizatora"
             },
             "lifespan_water_sink": {
-                "name": "\u017divotni vek rezervoara za \u010distu vodu"
+                "name": "Vek trajanja rezervoara za \u010distu vodu"
             },
             "lifespan_weed_rope": {
-                "name": "\u017divotni vek strune trimera za ivice"
+                "name": "Vek trajanja strune trimera za ivice"
             },
             "network_ip": {
                 "name": "IP adresa"
@@ -310,8 +310,8 @@
             "station_state": {
                 "name": "Status stanice",
                 "state": {
-                    "drying_mop": "Krpa za su\u0161enje",
-                    "emptying_dustbin": "Pra\u017enjenje posude",
+                    "drying_mop": "Su\u0161enje mopa",
+                    "emptying_dustbin": "Pra\u017enjenje posude za pra\u0161inu",
                     "idle": "Mirovanje",
                     "washing_mop": "Pranje mopa"
                 }
@@ -355,19 +355,19 @@
                 "name": "Automatsko pra\u017enjenje"
             },
             "border_spin": {
-                "name": "Rotacija ivice"
+                "name": "Rotacija na ivicama"
             },
             "border_switch": {
                 "name": "Prekida\u010d za ivicu"
             },
             "carpet_auto_fan_boost": {
-                "name": "Automatsko poja\u010danje na tepihu"
+                "name": "Automatsko poja\u010danje usisavanja na tepihu"
             },
             "child_lock": {
-                "name": "De\u010dija za\u0161tita"
+                "name": "Zaklju\u010davanje za decu"
             },
             "clean_preference": {
-                "name": "Prilago\u0111eno \u010di\u0161\u0107enje"
+                "name": "Preferencije \u010di\u0161\u0107enja"
             },
             "continuous_cleaning": {
                 "name": "Kontinuirano \u010di\u0161\u0107enje"
@@ -379,7 +379,7 @@
                 "name": "Upozorenje pri pomeranju nagore"
             },
             "safe_protect": {
-                "name": "Za\u0161tita sefa"
+                "name": "Bezbednosna za\u0161tita"
             },
             "true_detect": {
                 "name": "Precizno izbegavanje prepreka"
@@ -408,7 +408,7 @@
             "message": "Neophodna je verifikacija ure\u0111aja"
         },
         "invalid_auth": {
-            "message": "Neispravni kredencijali"
+            "message": "Neispravni pristupni podaci"
         },
         "setup_error": {
             "message": "Gre\u0161ka tokom pode\u0161avanja"
@@ -417,10 +417,10 @@
             "message": "Preuzimanje lokacija punja\u010da i samog ure\u0111aja nije podr\u017eano"
         },
         "vacuum_send_command_not_supported": {
-            "message": "Komanda {command} nije podr\u017eana od strane ure\u0111aja {name}."
+            "message": "Ure\u0111aj {name} ne podr\u017eava komandu {command}"
         },
         "vacuum_send_command_params_dict": {
-            "message": "Parametri moraju biti u obliku re\u010dnika (dictionary), a ne liste"
+            "message": "Parametri moraju biti re\u010dnik, a ne lista"
         },
         "vacuum_send_command_params_required": {
             "message": "Parametri su obavezni za komandu: {command}"
@@ -429,15 +429,15 @@
     "selector": {
         "installation_mode": {
             "options": {
-                "cloud": "Cloud veza",
-                "self_hosted": "Lokalno udomljeno"
+                "cloud": "Oblak",
+                "self_hosted": "Samostalno hostovano"
             }
         }
     },
     "services": {
         "raw_get_positions": {
-            "description": "Preuzima izvorni odgovor koji sadr\u017ei lokacije punja\u010da i samog ure\u0111aja.",
-            "name": "Preuzmi sirove pozicije"
+            "description": "Preuzima neobra\u0111eni odgovor koji sadr\u017ei lokacije punja\u010da i samog ure\u0111aja.",
+            "name": "Preuzmi neobra\u0111ene pozicije"
         }
     }
 }

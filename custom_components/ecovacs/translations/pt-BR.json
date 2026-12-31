@@ -203,6 +203,7 @@
                 "state": {
                     "high": "Alto",
                     "low": "Baixo",
+                    "medium": "M\u00e9dio",
                     "ultrahigh": "Ultra-alto"
                 }
             },
@@ -391,6 +392,7 @@
                         "state": {
                             "max": "M\u00e1x.",
                             "max_plus": "M\u00e1x+",
+                            "normal": "Normal",
                             "quiet": "Silencioso"
                         }
                     },

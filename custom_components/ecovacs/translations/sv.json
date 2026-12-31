@@ -8,7 +8,7 @@
             "invalid_auth": "Ogiltig autentisering",
             "invalid_url": "Ogiltig URL",
             "invalid_url_schema_override_mqtt_url": "Ogiltigt MQTT-URL-schema.\nURL:en ska b\u00f6rja med mqtt:// eller mqtts://.",
-            "invalid_url_schema_override_rest_url": "Ogiltigt REST-URL-schema.\nURL:en ska b\u00f6rja med http:// eller https://.",
+            "invalid_url_schema_override_rest_url": "Ogiltigt REST-URL-schema.\nURL:en ska b\u00f6rja med `http://` eller `https://`.",
             "invalid_verification_code": "Verifieringskoden \u00e4r ogiltig eller har g\u00e5tt ut.",
             "unknown": "Ov\u00e4ntat fel"
         },
